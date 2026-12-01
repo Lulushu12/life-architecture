@@ -143,7 +143,7 @@ export default function PositionEditor({ store, setStore, nav }) {
   const files = flipped ? [...FILES].reverse() : FILES;
 
   return (
-    <div className="page">
+    <div className="page gamepage">
       <TopBar title="Custom position" sub={valid ? "Ready" : `${issues.length} to fix`} onBack={() => nav("home")} />
 
       <div className="editboard" style={{ background: theme.dark }}>

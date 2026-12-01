@@ -847,51 +847,7 @@ textarea.input {
   cursor: pointer;
 }
 
-/* ---- desktop: bigger everything, board beside the side panel ---- */
-@media (orientation: landscape) and (min-width: 600px) {
-  :root {
-    --lboard: min(100dvh - 56px, 100vw - 300px);
-  }
-  .page.gamepage {
-    max-width: 100%;
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-content: start;
-    column-gap: 14px;
-    padding-left: max(8px, env(safe-area-inset-left));
-    padding-right: max(8px, env(safe-area-inset-right));
-  }
-  .gamepage > .topbar {
-    grid-column: 1 / -1;
-    box-sizing: border-box;
-    height: calc(56px + env(safe-area-inset-top));
-    padding: env(safe-area-inset-top) 0 0;
-  }
-  .page.gamepage {
-    padding-top: 0;
-  }
-  .gamepage > .boardrow,
-  .gamepage > .boardwrap {
-    grid-column: 1;
-    grid-row: 2 / 200;
-    align-self: start;
-    position: sticky;
-    top: calc(56px + env(safe-area-inset-top));
-  }
-  .gamepage > .boardrow > .boardwrap {
-    flex: none;
-  }
-  .gamepage .board {
-    width: var(--lboard);
-  }
-  .gamepage > *:not(.topbar):not(.boardrow):not(.boardwrap) {
-    grid-column: 2;
-    min-width: 0;
-  }
-  .gamepage .movelist {
-    max-height: 40dvh;
-  }
-}
+/* ---- desktop: bigger everything ---- */
 @media (min-width: 900px) {
   html,
   body {
@@ -901,30 +857,8 @@ textarea.input {
     max-width: 1180px;
     padding: 18px 26px 40px;
   }
-  .gamepage {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 360px;
-    align-content: start;
-    column-gap: 26px;
-    padding-left: 26px;
-    padding-right: 26px;
-  }
-  /* header spans the top; board holds the left column; everything else
-     flows down the right-hand column */
-  .gamepage > .topbar {
-    grid-column: 1 / -1;
-  }
-  .gamepage > .boardrow {
-    grid-column: 1;
-    grid-row: 2 / 200;
-    align-self: start;
+  .boardrow {
     gap: 10px;
-  }
-  .gamepage > *:not(.topbar):not(.boardrow) {
-    grid-column: 2;
-  }
-  .gamepage > .boardrow .board {
-    max-width: min(72vh, 660px);
   }
   .evalbar {
     width: 26px;
@@ -988,10 +922,83 @@ textarea.input {
   }
 }
 
-/* stack the side column under the board on medium screens */
-@media (min-width: 900px) and (max-width: 1100px) {
-  .gamepage {
-    grid-template-columns: minmax(0, 1fr) 310px;
+/* ---- board screens on wide windows: board left, everything else beside it ----
+   The one layout for every landscape window from 600px up, phones on their
+   side through desktop monitors. It must stay after the 900px block above.
+   The board is sized from the window height and never pushed under the side
+   column; the side column gets the remaining width, capped at 440px, and the
+   pair is centred so big monitors don't leave a dead strip on one side. */
+@media (orientation: landscape) and (min-width: 600px) {
+  :root {
+    --gp-top: calc(56px + env(safe-area-inset-top));
+    --gp-gap: clamp(12px, 2vw, 28px);
+    --gp-side: clamp(260px, 32vw, 440px);
+    /* 36px is the eval bar plus its gap, reserved on every screen so the
+       board is the same size whether or not the screen shows the bar */
+    --lboard: min(
+      100dvh - var(--gp-top) - 16px,
+      100vw - var(--gp-side) - 3 * var(--gp-gap) - 36px
+    );
+  }
+  .page.gamepage {
+    max-width: none;
+    display: grid;
+    grid-template-columns: auto var(--gp-side);
+    /* Row 1 is the header. The side column's items take the min-content rows
+       one each; the board spans all of them plus the last 1fr row, and the
+       1fr row soaks up whatever extra height the board needs, so the board
+       never stretches the gaps between side items. */
+    grid-template-rows: auto repeat(100, min-content) 1fr;
+    justify-content: center;
+    align-content: start;
+    column-gap: var(--gp-gap);
+    /* bottom padding matches the 16px taken off --lboard, so a screen whose
+       side column is shorter than the board fits the window exactly */
+    padding: 0 max(var(--gp-gap), env(safe-area-inset-right)) 16px
+      max(var(--gp-gap), env(safe-area-inset-left));
+  }
+  .gamepage > .topbar {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    box-sizing: border-box;
+    height: var(--gp-top);
+    padding: env(safe-area-inset-top) 0 0;
+  }
+  /* screens with an eval bar wrap the board in .boardrow; the rest render
+     .boardwrap directly, and the position editor has its own .editboard.
+     All three hold the left column. */
+  .gamepage > .boardrow,
+  .gamepage > .boardwrap,
+  .gamepage > .editboard {
+    grid-column: 1;
+    grid-row: 2 / -1;
+    align-self: start;
+    position: sticky;
+    top: var(--gp-top);
+  }
+  .gamepage > .boardrow > .boardwrap {
+    flex: none;
+  }
+  .gamepage .board,
+  .gamepage > .editboard {
+    width: var(--lboard);
+    margin-bottom: 0;
+  }
+  .gamepage > *:not(.topbar):not(.boardrow):not(.boardwrap):not(.editboard) {
+    grid-column: 2;
+    min-width: 0;
+  }
+  .gamepage .movelist {
+    max-height: 40dvh;
+  }
+}
+
+/* ---- board screens on tall wide windows (tablets, portrait monitors) ----
+   Stacked like the phone layout, but centred and capped so the board can't
+   outgrow the window height. */
+@media (orientation: portrait) and (min-width: 700px) {
+  .page.gamepage {
+    max-width: min(760px, 100dvh - 260px);
   }
 }
 
