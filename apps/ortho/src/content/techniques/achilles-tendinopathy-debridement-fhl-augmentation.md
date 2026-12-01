@@ -9,7 +9,7 @@ updated: 2026-08-16
 ## Indications & Contraindications
 
 **Indications**
-- Mid-portion or insertional Achilles tendinopathy that has failed a minimum of 6 months of structured conservative treatment: progressive tendon loading (HSR or eccentric decline-board program), activity modification, and a reasonable trial of adjunctive measures (shockwave, high-volume injection).
+- Mid-portion or insertional Achilles tendinopathy that has failed a minimum of 6 months of structured conservative treatment: progressive tendon loading (HSR or eccentric decline-board program), activity modification, and a reasonable trial of adjunctive measures (e.g., shockwave). High-volume injection is no longer a required step before surgery: the 2026 BMJ Inject RCT found no durable benefit vs sham at 12 months.
 - Mid-portion disease with imaging-confirmed degenerative tissue burden sufficient to explain symptoms (fusiform thickening, intrasubstance signal change/partial tearing on MRI or US).
 - Insertional disease with a symptomatic Haglund prominence and/or retrocalcaneal bursitis unresponsive to non-operative measures, or footprint detachment requiring reattachment.
 
