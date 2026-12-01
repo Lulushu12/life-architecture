@@ -80,7 +80,7 @@ The order puts protection first (0 to 3), then the cheap visible change (4), the
 7. change board theme and piece set and confirm they persist
 
 **CI:**
-- A `test` workflow runs on every push and pull request touching `apps/chess` or `packages/shared`.
+- A `test` workflow runs on every push and pull request touching `apps/chess` (which includes bumping its LA-Shared version; the shared code itself now lives in the LA-Shared repo).
 - The deploy and APK workflows wait for it.
 - `validate-lessons.mjs` joins CI.
 - The brand sweep joins CI with its allowlist.

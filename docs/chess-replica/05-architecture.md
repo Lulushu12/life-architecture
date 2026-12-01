@@ -43,7 +43,7 @@ apps/chess/
   test/fixtures/              (games, positions, stores, a scripted fake engine)
   test/e2e/*.spec.js          (Playwright flows against `vite preview` of the production build)
   playwright.config.js        (webServer: vite build && vite preview --port 4187; Chromium only)
-.github/workflows/test.yml    (on: push, pull_request; paths: apps/chess/**, packages/shared/**)
+.github/workflows/test.yml    (on: push, pull_request; paths: apps/chess/**; shared code comes from LA-Shared by version)
 ```
 
 Test doubles:
