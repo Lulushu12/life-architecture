@@ -13,7 +13,7 @@ updated: 2026-08-16
 - Open fracture.
 - Ulnar nerve dysfunction in the presence of a displaced fragment.
 - Gross valgus instability of the elbow.
-- Displaced fragments in adolescent throwing/overhead athletes and gymnasts, where a growing body of evidence (see Pitfalls) shows a markedly higher nonunion rate with cast treatment and raises real concern for long-term valgus instability and reduced throwing performance — many centers are lowering the threshold for fixation in this group specifically.
+- Displaced fragments in adolescent throwing/overhead athletes and gymnasts — an individualized, shared decision only: the 2025 Grahn RCT showed more nonunion with casting, but the 2026 SCIENCE RCT (Lancet) found no functional benefit from surgery for displaced fractures overall, so displacement alone is not an indication for ORIF.
 - Displacement thresholds historically cited (2 mm, 5 mm, 10–15 mm) have never been well-validated and vary by author — use clinical judgment regarding instability, incarceration, and patient activity demands rather than anchoring rigidly to a single millimeter cutoff.
 
 **Contraindications / relative contraindications**
@@ -67,7 +67,7 @@ updated: 2026-08-16
 
 - Historically cited displacement thresholds for surgery (2 mm, 5 mm, 10–15 mm) have never been well-validated and vary by author — do not treat any single number as definitive.
 - The traditional teaching that medial epicondyle nonunion is a benign, asymptomatic radiographic curiosity (given the extrasynovial location) is being challenged: a 2025 RCT reported nonunion in only 1/37 (2.7%) surgically-fixed fractures versus 24/35 (68.6%) cast-treated fractures, raising real questions about long-term valgus stability and throwing performance in the nonoperative group.
-- A follow-on UK multicenter RCT protocol (SCIENCE trial, results expected 2025–2027) is formally testing surgery vs. cast for displaced fractures and may further shift the displacement threshold for ORIF — treat current thresholds as evolving.
+- The SCIENCE RCT (Lancet 2026; children 7–15 y, 59 hospitals in the UK/Australia/New Zealand) found surgery offered no significant functional benefit over non-surgical care for displaced medial epicondyle fractures, was not cost-effective, and ~1 in 7 surgical patients needed a second operation (mostly screw removal) — non-operative care is the default for non-incarcerated fractures.
 - Iatrogenic ulnar nerve injury or irritation is the principal structure-at-risk complication of this exposure — most commonly from retraction injury or an unrecognized subluxating nerve riding over hardware; a formal transposition at the index procedure, when indicated, is protective.
 - Fragment fracture/comminution during extraction of an incarcerated piece, or during over-aggressive screw compression, converts a straightforward screw case into a more difficult suture-fixation case — anticipate this possibility and have suture fixation instruments open and available even when planning a screw.
 - Loss of terminal elbow extension is a recognized, generally mild postoperative finding after medial-sided elbow surgery in this population — usually resolves with the standard active-motion protocol below, but warrants monitoring if it persists beyond expected milestones.

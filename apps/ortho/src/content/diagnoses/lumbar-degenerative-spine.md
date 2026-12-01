@@ -3,7 +3,7 @@ title: Lumbar Degenerative Spine
 tags: Spine, Lumbar disc herniation, Lumbar spinal stenosis, Degenerative spondylolisthesis, Isthmic spondylolisthesis, Degenerative disc disease, Cauda equina syndrome, Facet arthropathy, Low back pain (non-specific), Meyerding, Pfirrmann, Modic changes, Lee (herniation zones), Schizas (stenosis morphology), lumbar spine, sciatica, discectomy, spinal stenosis, spondylolisthesis, cauda equina, facet joint, low back pain
 region: Spine
 specialty: Spine
-updated: 2026-08-15
+updated: 2026-12-01
 ---
 
 
@@ -324,6 +324,7 @@ Practical selection: TLIF is the default workhorse when direct decompression and
 - [Getting It Right First Time (GIRFT) National Cauda Equina Syndrome Pathway (2023) and subsequent systematic review of international CES guidelines (2025)](https://pubmed.ncbi.nlm.nih.gov/40000448/) — codifies the UK 4-hour emergency MRI standard and documents ongoing international variability in the exact red-flag symptom set and surgical timing thresholds used across guidelines — useful benchmark even outside the UK for setting institutional CES pathways.
 - [Low back pain and sciatica in over 16s: assessment and management, NICE NG59 (last updated 2025–2026)](https://www.nice.org.uk/guidance/ng59) — the reference guideline for non-specific LBP/sciatica management (exercise-first, no opioids, no routine imaging without red flags); note the 2026 update **withdrew** the psychological-therapy and combined physical-psychological programme recommendations pending evidence re-review — do not cite these as current NICE positions going forward.
 - [Open Versus Minimally Invasive Spine Surgery in the Treatment of Single-Level Degenerative Lumbar Spondylolisthesis: AO Spine Global Cross-Sectional Study (2025)](https://pubmed.ncbi.nlm.nih.gov/40211513/) — international practice-pattern survey highlighting substantial global variation in open-vs-MIS approach selection for degenerative spondylolisthesis, underscoring that technique choice remains surgeon/resource-driven rather than dictated by high-grade comparative evidence.
+- [NASS revises rhBMP-2 coverage recommendations for spinal fusion (Healio, Oct 2026; NASS release Aug 2026)](https://www.healio.com/news/orthopedics/20261005/nass-revises-rhbmp2-coverage-recommendations-for-spinal-fusion-surgery) — NASS coverage committee now supports rhBMP-2 as an adjunct in posterolateral lumbar fusion and TLIF in adults at high risk for nonunion, based on the original FDA IDE studies and a patient-data reanalysis; payer-coverage guidance (not a clinical practice guideline), and NASS notes open questions on when benefit outweighs risk. Practice takeaway: reserve rhBMP-2 for high-nonunion-risk fusions and cite the revised NASS coverage document in prior-authorization appeals.
 
 ---
 
