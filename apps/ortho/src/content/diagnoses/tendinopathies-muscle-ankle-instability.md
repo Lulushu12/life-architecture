@@ -3,7 +3,7 @@ title: Tendinopathies, Muscle Injuries & Ankle Instability
 tags: Sports, Multi-region, Achilles tendon rupture, Achilles tendinopathy, Lateral epicondylitis, Medial epicondylitis, Hamstring injury, Proximal hamstring avulsion, Quadriceps/calf strain, Lateral ankle sprain, Chronic lateral ankle instability, Peroneal tendon pathology, Distal biceps rupture, BAMIC (muscle injury), Haglund/insertional vs mid-portion Achilles, Puranen-Orava/MRI grading (hamstring), CFA (ankle instability, reference), tendinopathy, muscle strain, ankle sprain, achilles, epicondylitis, hamstring, chronic ankle instability, biceps rupture
 region: Multi-region
 specialty: Sports
-updated: 2026-08-15
+updated: 2026-12-01
 ---
 
 
@@ -23,7 +23,7 @@ updated: 2026-08-15
 |---|---|---|
 | 1st line | Heavy slow resistance (HSR) or eccentric (Alfredson) loading, 12 wks | HSR to flat ground/no dorsiflexion past neutral; avoid deep eccentric decline board (loads insertion adversely) |
 | 2nd line | Shockwave (ESWT), topical/oral NSAID short course, activity modification | Radial ESWT — evidence "not certain" per recent RCT (2025) but reasonable adjunct |
-| Injection | High-volume injection (HVI) — signal for benefit vs placebo; PRP inconclusive; **steroid peritendinous injection contraindicated** (rupture risk) | Same; avoid steroid near insertion/bursa |
+| Injection | High-volume injection (HVI) — no durable benefit vs sham in the 2026 BMJ Inject RCT (earlier SR signal not confirmed); PRP inconclusive; **steroid peritendinous injection contraindicated** (rupture risk) | Same; avoid steroid near insertion/bursa |
 | Surgical | Debridement ± FHL transfer if failed 6 mo conservative, >50% tendon involvement | Haglund resection + insertional debridement ± FHL augmentation if >50% detachment needed |
 
 **Lateral / medial epicondylitis (tennis / golfer's elbow)**
@@ -320,6 +320,7 @@ Use this framework clinically to decide: (1) non-op vs operative candidacy (mech
 - **2025 (PMC/collegiate athlete cohort)** — [Application of the British Athletics Muscle Injury Classification in Collegiate Football Athletes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11951125/): validates BAMIC's applicability and prognostic value (RTP correlation) outside the elite European track/football population it was originally derived in, broadening its evidence base to US collegiate sport.
 - **2022→2025 update trajectory (Science & Medicine in Football)** — [The BAMIC grading system as a predictor of return to play following hamstring injury in professional football players](https://pubmed.ncbi.nlm.nih.gov/36148699/): establishes the grade-RTP correlation and the disproportionate impact of intramuscular tendon ("c") involvement referenced in the Classification and Quick Reference sections.
 - **2025 (SAGE/BJSM affiliated)** — [Comparing single-incision and double-incision techniques in distal biceps tendon repair: a systematic review and meta-analysis](https://journals.sagepub.com/doi/10.1177/17585732251399838): current-generation comparative meta-analysis reassessing the single- vs double-incision complication/functional trade-off with modern technique series, informing the nuanced (no longer simply "double-incision is safer") counseling in this monograph.
+- **High-volume injection (with or without corticosteroid) no better than sham for midportion Achilles tendinopathy at 12 months (Oct 2026)**: Inject trial, single-centre, participant- and assessor-masked three-arm RCT, 192 adults; no clear VISA-A differences vs sham at 52 weeks (HVI+steroid −3.5, HVI without steroid +4.0, both CIs spanning zero), short-term gain only for steroid HVI at 6 weeks and worse outcomes than non-steroid HVI at 26 weeks — [Efficacy and cost effectiveness of high volume injections with and without corticosteroid compared with sham for midportion Achilles tendinopathy (Inject trial) (BMJ, 2026)](https://doi.org/10.1136/bmj-2026-100807). Practice takeaway: do not rely on high-volume injection; exercise loading remains first-line and steroid HVI offers no durable benefit.
 
 ## Key References
 

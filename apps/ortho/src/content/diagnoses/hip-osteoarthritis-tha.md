@@ -3,7 +3,7 @@ title: Hip Osteoarthritis & Total Hip Arthroplasty
 tags: Arthroplasty, Pelvis & Hip, Hip osteoarthritis, Inflammatory hip arthritis, Total hip arthroplasty, Kellgren-Lawrence, Tönnis (OA grade), Dorr (femoral bone), Paprosky (defects, reference), hip arthroplasty, coxarthrosis, thr, dual mobility, spinopelvic, vte prophylaxis, bearing surfaces, revision hip
 region: Pelvis & Hip
 specialty: Arthroplasty
-updated: 2026-08-15
+updated: 2026-12-01
 ---
 
 
@@ -323,6 +323,7 @@ International consensus remains fragmented, but the practical synthesis: **CHEST
 - **[Robot-assisted vs conventional THA — multicenter open-label RCT (2025)](https://pubmed.ncbi.nlm.nih.gov/40701283/)** and companion **[radiographic RCT](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11208392/)** — robotic assistance improves component-position accuracy and reduces variance but does not yet demonstrate superior clinical/functional outcomes, while adding ~30–35 minutes of operative time — the evidence base practicing surgeons should cite when counseling patients on robotic THA marketing claims.
 - **[Persistent lack of international consensus on VTE prophylaxis after THA (2025)](https://pubmed.ncbi.nlm.nih.gov/40543826/)** — confirms continued heterogeneity across CHEST, ICM, NICE, and national society guidance in 2025, underscoring that individualized risk stratification (rather than a single universal protocol) remains the defensible practice standard going into 2026.
 - **[Emerging techniques for massive acetabular bone loss in revision hip arthroplasty — AAOS Now (2025)](https://www.aaos.org/aaosnow/2025/june/clinical/clinical01/)** — summarizes the growing role of porous titanium augments and modular reconstruction for Paprosky IIB–IIIB defects, the current state-of-the-art extension of the classic Paprosky-driven revision framework.
+- **EPCAT III — aspirin alone from day 1 is non-inferior to a rivaroxaban lead-in after THA/TKA (NEJM, Jul 2026; catch-up item published before the Aug 2026 sweep)**: Canadian multicentre (15 centres) non-inferiority RCT of 5,429 patients randomized to aspirin 81 mg daily vs rivaroxaban 10 mg daily for 5 days, both followed by aspirin 81 mg (9 more days after TKA, 30 after THA). Symptomatic VTE 0.48% vs 0.45% (margin 0.7 percentage points); major/clinically relevant non-major bleeding 1.66% vs 2.04%. Level I evidence (Shivakumar S et al., N Engl J Med 2026, DOI 10.1056/NEJMoa2603649) — [NEJM Clinician summary](https://clinician.nejm.org/aspirin-alone-vte-prophylaxis-joint-replacement-CLINjwNA60394); [McMaster ClotPlus record](https://plus.mcmaster.ca/ClotPlus/Home/Article/389628); [NCT04075240](https://clinicaltrials.gov/study/NCT04075240). Practice takeaway: for standard-risk elective THA/TKA, aspirin monotherapy from the first postoperative day is supported; a routine DOAC lead-in adds no VTE benefit.
 
 ---
 

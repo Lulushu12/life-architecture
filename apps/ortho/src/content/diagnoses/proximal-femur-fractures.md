@@ -3,7 +3,7 @@ title: Proximal Femur Fractures
 tags: Trauma, Pelvis & Hip, Femoral neck fracture, Intertrochanteric fracture, Subtrochanteric fracture, Femoral head fracture, Garden, Pauwels, AO/OTA 31, Evans-Jensen, Seinsheimer, Pipkin, hip fracture, femoral neck, intertrochanteric, subtrochanteric, pipkin, cephalomedullary nail, hemiarthroplasty, orthogeriatrics
 region: Pelvis & Hip
 specialty: Trauma
-updated: 2026-08-15
+updated: 2026-12-01
 ---
 
 
@@ -30,7 +30,7 @@ updated: 2026-08-15
 |---|---|---|---|
 | **Femoral neck, non-displaced/valgus-impacted (Garden I–II)** | Rarely in non-ambulatory, low-demand, high-risk patients | In situ percutaneous fixation (cannulated screws or FNS) | Sliding hip screw ± derotation screw |
 | **Femoral neck, displaced (Garden III–IV)**, young/biological age <60 | Not appropriate | Urgent (<6–12 h ideal) anatomic closed/open reduction + internal fixation to limit AVN risk | If reduction fails/comminuted → arthroplasty |
-| **Femoral neck, displaced, elderly (>60–65, low-demand)** | Not appropriate (except comfort-care) | Hemiarthroplasty (cemented) | THA if active/independent, good cognition, low dislocation risk |
+| **Femoral neck, displaced, elderly (>60–65, low-demand)** | Not appropriate (except comfort-care) | Hemiarthroplasty (cemented) | THA if active/independent, good cognition, low dislocation risk — use a dual-mobility cup (DUALITY RCT 2026: dislocation 1.3% vs 4.2%) |
 | **Intertrochanteric, stable (31-A1)** | Non-ambulatory/end-of-life patients only | Sliding hip screw (SHS) or cephalomedullary nail — equivalent outcomes | — |
 | **Intertrochanteric, unstable (31-A2/A3, reverse oblique, subtrochanteric extension)** | Not appropriate | Cephalomedullary nail (CMN) | SHS with trochanteric stabilization plate if nail unavailable |
 | **Subtrochanteric** | Not appropriate (traction is temporizing only) | Long cephalomedullary nail with anatomic/near-anatomic reduction | Locking plate if nail contraindicated (severe deformity/implant in situ) |
@@ -285,7 +285,7 @@ After emergent closed reduction of the hip dislocation (within 6 h to minimize A
 
 **Femoral neck fracture (arthroplasty):**
 
-- Dislocation — higher with THA than hemiarthroplasty, further reduced with dual-mobility constructs or robust posterior capsular repair.
+- Dislocation — higher with THA than hemiarthroplasty, further reduced with dual-mobility constructs (≈70% relative reduction vs standard cups in the 2026 DUALITY RCT) or robust posterior capsular repair.
 - Periprosthetic fracture — lower with cemented stems.
 - Periprosthetic joint infection.
 - Leg-length discrepancy.
@@ -336,6 +336,7 @@ After emergent closed reduction of the hip dislocation (within 6 h to minimize A
 - **2024–2025 — Emerging orthogeriatric co-management cohort data** continue to refine the mortality/complication benefit signal: recent retrospective cohorts show orthogeriatric liaison care significantly reduces infection-related complications and infection-associated mortality (with less consistent effect on all-cause mortality across studies), reinforcing interdisciplinary co-management as a core, guideline-endorsed process measure rather than solely a mortality lever. [Orthogeriatric co-management of fragility fractures — retrospective cohort study on one-year mortality and functional outcomes (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12831399/); [Orthogeriatric Care Following Hip Fracture — Improving Post-Operative Outcomes in an Aged Population (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11050858/)
 - **2023–2025 — Complication-rate database analyses comparing SHS and CMN** for intertrochanteric fractures at scale (large administrative datasets) largely corroborate RCT-level equivalence in major outcomes while identifying implant-specific complication signatures (nail-tip fracture vs. screw-cutout/medialization), supporting the pattern-based selection algorithm over a one-size-fits-all implant policy. [Complication Rates in Intertrochanteric Fractures — database analysis comparing SHS and CMN (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11283303/)
 - **2025–2026 — Randomized and cohort comparisons of femoral neck locking plate/FNS-type constructs vs. multiple cannulated screws** in young femoral neck fracture patients continue to show functional and union-time advantages for fixed-angle devices, with cannulated screws retaining a role where implant cost or availability is limiting — relevant directly to resource-variable practice settings including much of Europe. [Femoral neck locking plate versus multiple cannulated screws — randomized controlled trial (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12359918/)
+- **DUALITY — dual-mobility cups cut dislocation ~70% after THA for displaced femoral neck fracture (Lancet, Jul 2026; catch-up item published before the Aug 2026 sweep)**: international registry-based superiority RCT (44 hospitals, Sweden + UK; 1,600 patients ≥65 y; ~98% analysed at 1 year) of dual-mobility vs standard acetabular cups in THA for displaced FNF. 1-year dislocation 1.3% vs 4.2%, with fewer overall surgical complications; reoperation, PJI, mortality, HRQoL and hip function were similar. Level I evidence; economic analysis pending — [Hailer NP et al., Duality RCT, Lancet 2026 (NDORMS record)](https://www.ndorms.ox.ac.uk/publications/publication_modal/2445506); [QMUL release](https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/hip-fracture-patients-three-times-less-likely-to-need-repeat-surgery-with-dual-mobility-hip-replacements.html); [NCT03909815](https://clinicaltrials.gov/study/NCT03909815). Practice takeaway: when THA is chosen for a displaced FNF in an older patient, a dual-mobility cup is now the evidence-based default rather than a niche option for high-risk patients only.
 
 ## Key References
 
