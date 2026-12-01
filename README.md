@@ -13,11 +13,13 @@ write-through on every action) unless noted.
 | Focus | `apps/focus` | `/focus/` | Pomodoro, named task timers, interval break/posture reminders, and daily stats. |
 | Games | `apps/games` | `/games/` | Chess clock (Fischer increment), sudoku with unique-solution generator, cryptograms. |
 | Ortho | `apps/ortho` | `/ortho/` | Personal clinical reference — articles authored in-app (on-device) or as Markdown files in `apps/ortho/src/content/`, searchable and offline. Ships a full orthopedic knowledge base: a Diagnoses section with 36 monographs (262 diagnoses, treatment ladders, rehab protocols, linked 2023–2026 evidence) plus classification and technique articles extracted into the app's native sections, refreshed monthly by a scheduled evidence sweep (`apps/ortho/UPDATE-PROTOCOL.md`). Also carries a Concurs section: the Foișor 2026 specialist-exam tematica (83 clinical and operative topics in `apps/ortho/src/content/concurs/`) with a recap, a timed oral-presentation drill graded per section, and commission Q&A cards on a spaced-repetition schedule. |
-| Chess | `apps/chess` | `/chess/` | Full chess app on local Stockfish 16 NNUE (WASM): bot personas with adjustable strength and banter, Game Review with move classification and accuracy, analysis board, blunder puzzles, pass & play. Engine GPLv3; pieces cburnett (lichess); openings lichess-org/chess-openings. |
 
-Food (recipes and the macro log, formerly Calories) moved to its own repo,
-[Lulushu12/Food](https://github.com/Lulushu12/Food), served at `/Food/`. The
-old `/calories/` path redirects there.
+Two apps moved to their own repos, with the old paths redirecting there:
+
+- Food (recipes and the macro log, formerly Calories):
+  [Lulushu12/Food](https://github.com/Lulushu12/Food), served at `/Food/`.
+- Chess: [Lulushu12/Chess](https://github.com/Lulushu12/Chess), served at
+  `/Chess/`. Its backup receiver stays here in `ops/la-backup`.
 
 ## Development
 
@@ -50,7 +52,6 @@ install straight from the phone:
 
 | App | Download |
 |-----|----------|
-| Chess | `releases/download/chess-latest/chess.apk` |
 | Whist & Rentz | `releases/download/whist-latest/whist.apk` |
 | Games | `releases/download/games-latest/games.apk` |
 | Breathe | `releases/download/breathe-latest/breathe.apk` |
@@ -77,7 +78,8 @@ Without a keystore the workflow builds debug APKs — installable, but
 `debuggable`, meaning anything with ADB access can attach to the process and
 read app storage. For a build you keep on your phone, add four repo secrets
 and the workflow assembles signed, non-debuggable releases instead (one
-keystore signs all seven):
+keystore signs all six; add the same four secrets to the Chess repo so its APK
+shares the signature):
 
 ```sh
 keytool -genkeypair -v -keystore release.jks -alias apps \
@@ -105,7 +107,6 @@ Four apps make no network calls whatsoever:
 | App | Network use |
 |-----|-------------|
 | Breathe, Focus, Ortho, Whist | none — fully offline |
-| Chess | optional live-AI bot banter; inert until you paste an endpoint and key |
 | Life Architecture | optional GitHub branch sync (needs a PAT) and AI coach (needs a key); both off by default |
 | Games | "fetch quotes" adds new cryptograms from a public quote API; bundled puzzles work offline |
 
@@ -156,8 +157,8 @@ in the plugin list, `registerSw()` from the app, a config snapshot per record
 with totals derived on read, and single-key localStorage persistence written
 through on every state change via `createStore`.
 
-All seven apps share one origin on GitHub Pages (and with Food, which lives
-in its own repo at `/Food/`), so they share localStorage
+All six apps share one origin on GitHub Pages (and with Food and Chess, which
+live in their own repos at `/Food/` and `/Chess/`), so they share localStorage
 and CacheStorage. Never clear caches you do not own by name prefix, and never
 assume a storage key is private to one app.
 

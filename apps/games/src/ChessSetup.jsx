@@ -200,7 +200,7 @@ export default function ChessSetup({ prefs, native, onPrefs, onStart, onCancel, 
 
       {!native && (
         <p className="hint small center">
-          <a className="linkbtn" href="../chess/">
+          <a className="linkbtn" href="/Chess/">
             Open full Chess app
           </a>
         </p>
