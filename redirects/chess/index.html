@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess</title>
+    <meta http-equiv="refresh" content="0; url=/Chess/" />
+    <link rel="canonical" href="/Chess/" />
+    <style>
+      body { background: #0b1220; color: #e6ecf7; font: 16px system-ui, sans-serif; padding: 32px 16px; }
+      a { color: #84cc16; }
+    </style>
+  </head>
+  <body>
+    <p>Chess has moved to <a href="/Chess/">/Chess/</a>. Your games and settings come with it.</p>
+    <script>
+      // Drop the old chess service worker so this scope stops serving the cached app.
+      // The new app's scope is /Chess/ (capital C), which this never matches.
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.getRegistrations().then((regs) => {
+          for (const r of regs) if (new URL(r.scope).pathname === "/life-architecture/chess/") r.unregister();
+        });
+      }
+      location.replace("/Chess/" + location.search);
+    </script>
+  </body>
+</html>
