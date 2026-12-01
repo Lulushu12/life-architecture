@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import path from 'node:path'
-import { sharedSw } from '../../packages/shared/vite/swPlugin.js'
+import { sharedSw } from '@lulushu12/la-shared/vite/swPlugin.js'
 
 // Two build targets share this config:
 //   `vite build`                 → GitHub Pages, served from /life-architecture/chess/
@@ -25,8 +25,11 @@ export default defineConfig(({ mode }) => ({
   },
   base: mode === 'android' ? './' : '/life-architecture/chess/',
   resolve: {
-    alias: { '@shared': path.resolve(__dirname, '../../packages/shared/src') },
+    alias: { '@shared': path.resolve(__dirname, 'node_modules/@lulushu12/la-shared/src') },
     dedupe: ['react', 'react-dom', '@capacitor/core', '@capacitor/app', '@capacitor/local-notifications'],
   },
-  server: { fs: { allow: [path.resolve(__dirname, '../..')] } },
+  // @shared is app source that happens to live in node_modules: serve it
+  // as-is in dev rather than pre-bundling it, so every shared module loads
+  // once and sees this app's import.meta.env.
+  optimizeDeps: { exclude: ['@shared', '@lulushu12/la-shared'] },
 }))

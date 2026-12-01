@@ -5,8 +5,7 @@ import path from "node:path";
 // plugin and the build-time defines stay out of the test run.
 export default defineConfig({
   resolve: {
-    alias: { "@shared": path.resolve(__dirname, "../../packages/shared/src") },
-    // packages/shared has no node_modules of its own; resolve its imports here.
+    alias: { "@shared": path.resolve(__dirname, "node_modules/@lulushu12/la-shared/src") },
     dedupe: ["react", "react-dom", "@capacitor/core", "@capacitor/app", "@capacitor/local-notifications"],
   },
   define: {
