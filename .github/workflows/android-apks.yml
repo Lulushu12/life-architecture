@@ -32,7 +32,6 @@ jobs:
         app:
           - breathe
           - focus
-          - games
           - life-architecture
     defaults:
       run:
