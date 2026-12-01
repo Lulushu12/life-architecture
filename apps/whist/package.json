@@ -14,6 +14,7 @@
     "@capacitor/android": "^6.2.1",
     "@capacitor/app": "^6.0.3",
     "@capacitor/core": "^6.2.1",
+    "@lulushu12/la-shared": "github:Lulushu12/LA-Shared#c7f99ea9a54c3bb748a4e084d09908a3c07c4eb8",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
