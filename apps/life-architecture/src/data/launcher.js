@@ -5,7 +5,8 @@ export const APPS = [
   { id: "breathe", name: "Breathe", key: "breathe-v1", glyph: "◌" },
   // Food lives in its own repo at /Food/; its store key and event app id stay "calories".
   { id: "calories", name: "Food", key: "calories-v1", glyph: "▦", href: "/Food/" },
-  { id: "games", name: "Games", key: "games-v1", glyph: "▣" },
+  // Games became Puzzles, in its own repo at /Puzzles/; its store key stays "games-v1".
+  { id: "games", name: "Puzzles", key: "games-v1", glyph: "▣", href: "/Puzzles/" },
   // Chess lives in its own repo at /Chess/; its store key stays "chess-v1".
   { id: "chess", name: "Chess", key: "chess-v1", glyph: "♞", href: "/Chess/" },
   // Whist lives in its own repo at /Whist/; its store key stays "whist-rentz-v1".

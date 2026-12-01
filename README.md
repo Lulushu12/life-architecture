@@ -10,9 +10,8 @@ write-through on every action) unless noted.
 | Life Architecture | `apps/life-architecture` | `/` | Habit tracker RPG and the suite's home: daily/long-term quests, XP, levels, streaks, weekly schedule, PPL training log with an overload gate, macro protocol view, optional AI coach. Local-first; backup/import is the sync story (an optional GitHub branch sync exists but is off by default). Reads Focus and Breathe activity through the shared event ledger to auto-complete quests, and the day's macros from Food. |
 | Breathe | `apps/breathe` | `/breathe/` | Wim Hof-style guided breathing rounds + meditation timer, with session history and synthesized audio cues. |
 | Focus | `apps/focus` | `/focus/` | Pomodoro, named task timers, interval break/posture reminders, and daily stats. |
-| Games | `apps/games` | `/games/` | Chess clock (Fischer increment), sudoku with unique-solution generator, cryptograms. |
 
-Four apps moved to their own repos, with the old paths redirecting there:
+Five apps moved to their own repos, with the old paths redirecting there:
 
 - Food (recipes and the macro log, formerly Calories):
   [Lulushu12/Food](https://github.com/Lulushu12/Food), served at `/Food/`.
@@ -22,6 +21,8 @@ Four apps moved to their own repos, with the old paths redirecting there:
   `/Ortho/`, with its monthly evidence sweep.
 - Whist & Rentz: [Lulushu12/Whist](https://github.com/Lulushu12/Whist), served
   at `/Whist/`.
+- Puzzles (formerly Games): [Lulushu12/Puzzles](https://github.com/Lulushu12/Puzzles),
+  served at `/Puzzles/`. Games' chess clock moved into Chess.
 
 ## Development
 
@@ -54,7 +55,6 @@ install straight from the phone:
 
 | App | Download |
 |-----|----------|
-| Games | `releases/download/games-latest/games.apk` |
 | Breathe | `releases/download/breathe-latest/breathe.apk` |
 | Focus | `releases/download/focus-latest/focus.apk` |
 | Life Architecture | `releases/download/life-architecture-latest/life-architecture.apk` |
@@ -78,8 +78,8 @@ Without a keystore the workflow builds debug APKs — installable, but
 `debuggable`, meaning anything with ADB access can attach to the process and
 read app storage. For a build you keep on your phone, add four repo secrets
 and the workflow assembles signed, non-debuggable releases instead (one
-keystore signs all four; add the same four secrets to the Chess, Ortho and
-Whist repos so their APKs share the signature):
+keystore signs all three; add the same four secrets to the Chess, Ortho, Whist,
+Puzzles and Food repos so their APKs share the signature):
 
 ```sh
 keytool -genkeypair -v -keystore release.jks -alias apps \
@@ -108,7 +108,6 @@ Two apps make no network calls whatsoever:
 |-----|-------------|
 | Breathe, Focus | none — fully offline |
 | Life Architecture | optional GitHub branch sync (needs a PAT) and AI coach (needs a key); both off by default |
-| Games | "fetch quotes" adds new cryptograms from a public quote API; bundled puzzles work offline |
 
 `INTERNET` is outbound-only; it opens no port and lets nothing in. Each app
 serves its own assets in-process via `WebViewAssetLoader`, not over a socket,
@@ -158,9 +157,9 @@ in the plugin list, `registerSw()` from the app, a config snapshot per record
 with totals derived on read, and single-key localStorage persistence written
 through on every state change via `createStore`.
 
-All four apps share one origin on GitHub Pages (and with Food, Chess, Ortho and
-Whist, which live in their own repos at `/Food/`, `/Chess/`, `/Ortho/` and
-`/Whist/`), so they share localStorage
+All three apps share one origin on GitHub Pages (and with Food, Chess, Ortho,
+Whist and Puzzles, which live in their own repos at `/Food/`, `/Chess/`,
+`/Ortho/`, `/Whist/` and `/Puzzles/`), so they share localStorage
 and CacheStorage. Never clear caches you do not own by name prefix, and never
 assume a storage key is private to one app.
 
