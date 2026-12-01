@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ortho</title>
+    <meta http-equiv="refresh" content="0; url=/Ortho/" />
+    <link rel="canonical" href="/Ortho/" />
+    <style>
+      body { background: #0b1220; color: #e6ecf7; font: 16px system-ui, sans-serif; padding: 32px 16px; }
+      a { color: #84cc16; }
+    </style>
+  </head>
+  <body>
+    <p>Ortho has moved to <a href="/Ortho/">/Ortho/</a>. Your articles and settings come with it.</p>
+    <script>
+      // Drop the old Ortho service worker so this scope stops serving the cached app.
+      // The new app's scope is /Ortho/ (capital O), which this never matches.
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.getRegistrations().then((regs) => {
+          for (const r of regs) if (new URL(r.scope).pathname === "/life-architecture/ortho/") r.unregister();
+        });
+      }
+      location.replace("/Ortho/" + location.search);
+    </script>
+  </body>
+</html>

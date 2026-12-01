@@ -34,7 +34,6 @@ jobs:
           - focus
           - games
           - life-architecture
-          - ortho
           - whist
     defaults:
       run:

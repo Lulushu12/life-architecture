@@ -9,7 +9,8 @@ export const APPS = [
   // Chess lives in its own repo at /Chess/; its store key stays "chess-v1".
   { id: "chess", name: "Chess", key: "chess-v1", glyph: "♞", href: "/Chess/" },
   { id: "whist", name: "Whist", key: "whist-rentz-v1", glyph: "♠" },
-  { id: "ortho", name: "Ortho", key: "ortho-v1", glyph: "✚" },
+  // Ortho lives in its own repo at /Ortho/; its store key stays "ortho-v1".
+  { id: "ortho", name: "Ortho", key: "ortho-v1", glyph: "✚", href: "/Ortho/" },
 ];
 
 const TIME_KEY = /(at|time|ts|date|updated|created|started|ended|saved|last)$/i;

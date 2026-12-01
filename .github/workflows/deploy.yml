@@ -11,7 +11,7 @@ permissions:
 
 env:
   # life-architecture is served at the site root; the rest at /<name>/
-  SUB_APPS: whist breathe focus games ortho
+  SUB_APPS: whist breathe focus games
 
 jobs:
   deploy:
@@ -42,8 +42,8 @@ jobs:
             cp -r "apps/$app/dist/." "site/$app/"
           done
           # Apps that moved to their own repos (Calories to Lulushu12/Food at
-          # /Food/, chess to Lulushu12/Chess at /Chess/): each old path redirects
-          # there and retires its service worker.
+          # /Food/, chess to Lulushu12/Chess at /Chess/, ortho to Lulushu12/Ortho
+          # at /Ortho/): each old path redirects there and retires its service worker.
           cp -r redirects/. site/
 
       - uses: peaceiris/actions-gh-pages@v4
