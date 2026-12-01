@@ -8,14 +8,12 @@ on:
     branches-ignore: [main]
     paths:
       - "apps/chess/**"
-      - "packages/shared/**"
       - "tools/brand-sweep/**"
       - "ops/la-backup/**"
       - ".github/workflows/test.yml"
   pull_request:
     paths:
       - "apps/chess/**"
-      - "packages/shared/**"
       - "tools/brand-sweep/**"
       - "ops/la-backup/**"
       - ".github/workflows/test.yml"

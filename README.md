@@ -131,16 +131,23 @@ and drops the (redundant) service worker.
 
 ## Conventions
 
-Shared infrastructure lives in `packages/shared` (source only, no build step,
-no npm workspace): design tokens and base CSS, UI primitives (toggle, stepper,
+Shared infrastructure lives in its own repository,
+[LA-Shared](https://github.com/Lulushu12/LA-Shared) (`@lulushu12/la-shared`,
+source only, no build step, not on npm). Each app installs it from a git tag
+(`"@lulushu12/la-shared": "github:Lulushu12/LA-Shared#<version>"` in its
+`package.json`) and imports it as `@shared/...` through a Vite alias that
+points at the installed package's `src`. To change shared code, change
+LA-Shared, tag a new version there, then bump the dependency in each app
+(`npm install github:Lulushu12/LA-Shared#<new tag>`) and commit the lockfile.
+It holds design tokens and base CSS, UI primitives (toggle, stepper,
 confirm sheet, toasts), an error boundary, a versioned localStorage store with
 migration and corruption recovery, the backup/import panel, a Vite plugin that
 generates each app's service worker with a per-app cache prefix and a
 build-hash cache name, history-backed navigation with Android Back handling,
 wake lock, synthesized audio and haptics, local notifications, and the
 cross-app event ledger (`la_events_v1`) that Life Architecture reads.
-`packages/shared/README.md` is the contract; `packages/shared/ADOPTION.md` is
-the checklist a new app follows.
+LA-Shared's `README.md` is the contract (including the exact Vite wiring);
+its `ADOPTION.md` is the checklist a new app follows.
 
 New apps copy the patterns of `apps/whist`: same dependency set, dark
 mobile-first UI, a `base` that switches between `/life-architecture/<name>/`
