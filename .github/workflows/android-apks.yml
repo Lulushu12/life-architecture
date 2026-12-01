@@ -34,7 +34,6 @@ jobs:
           - focus
           - games
           - life-architecture
-          - whist
     defaults:
       run:
         working-directory: apps/${{ matrix.app }}

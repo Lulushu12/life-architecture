@@ -1,8 +1,0 @@
-{
-  "appId": "io.github.lulushu12.whist",
-  "appName": "Whist & Rentz",
-  "webDir": "dist",
-  "android": {
-    "webContentsDebuggingEnabled": false
-  }
-}

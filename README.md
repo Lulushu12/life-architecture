@@ -8,12 +8,11 @@ write-through on every action) unless noted.
 | App | Path | Serves at | Description |
 |-----|------|-----------|-------------|
 | Life Architecture | `apps/life-architecture` | `/` | Habit tracker RPG and the suite's home: daily/long-term quests, XP, levels, streaks, weekly schedule, PPL training log with an overload gate, macro protocol view, optional AI coach. Local-first; backup/import is the sync story (an optional GitHub branch sync exists but is off by default). Reads Focus and Breathe activity through the shared event ledger to auto-complete quests, and the day's macros from Food. |
-| Whist & Rentz | `apps/whist` | `/whist/` | Scorekeeper for Romanian Whist and Rentz. Configurable rules, undo/edit with recompute, resume unfinished games, JSON backup. |
 | Breathe | `apps/breathe` | `/breathe/` | Wim Hof-style guided breathing rounds + meditation timer, with session history and synthesized audio cues. |
 | Focus | `apps/focus` | `/focus/` | Pomodoro, named task timers, interval break/posture reminders, and daily stats. |
 | Games | `apps/games` | `/games/` | Chess clock (Fischer increment), sudoku with unique-solution generator, cryptograms. |
 
-Three apps moved to their own repos, with the old paths redirecting there:
+Four apps moved to their own repos, with the old paths redirecting there:
 
 - Food (recipes and the macro log, formerly Calories):
   [Lulushu12/Food](https://github.com/Lulushu12/Food), served at `/Food/`.
@@ -21,6 +20,8 @@ Three apps moved to their own repos, with the old paths redirecting there:
   `/Chess/`. Its backup receiver stays here in `ops/la-backup`.
 - Ortho: [Lulushu12/Ortho](https://github.com/Lulushu12/Ortho), served at
   `/Ortho/`, with its monthly evidence sweep.
+- Whist & Rentz: [Lulushu12/Whist](https://github.com/Lulushu12/Whist), served
+  at `/Whist/`.
 
 ## Development
 
@@ -53,7 +54,6 @@ install straight from the phone:
 
 | App | Download |
 |-----|----------|
-| Whist & Rentz | `releases/download/whist-latest/whist.apk` |
 | Games | `releases/download/games-latest/games.apk` |
 | Breathe | `releases/download/breathe-latest/breathe.apk` |
 | Focus | `releases/download/focus-latest/focus.apk` |
@@ -78,8 +78,8 @@ Without a keystore the workflow builds debug APKs — installable, but
 `debuggable`, meaning anything with ADB access can attach to the process and
 read app storage. For a build you keep on your phone, add four repo secrets
 and the workflow assembles signed, non-debuggable releases instead (one
-keystore signs all five; add the same four secrets to the Chess and Ortho repos
-so their APKs share the signature):
+keystore signs all four; add the same four secrets to the Chess, Ortho and
+Whist repos so their APKs share the signature):
 
 ```sh
 keytool -genkeypair -v -keystore release.jks -alias apps \
@@ -102,11 +102,11 @@ local alarm, it never touches the network. Every app registers `@capacitor/app` 
 hardware Back button pops in-app screens instead of closing the activity;
 no other native API is reachable from the WebView.
 
-Three apps make no network calls whatsoever:
+Two apps make no network calls whatsoever:
 
 | App | Network use |
 |-----|-------------|
-| Breathe, Focus, Whist | none — fully offline |
+| Breathe, Focus | none — fully offline |
 | Life Architecture | optional GitHub branch sync (needs a PAT) and AI coach (needs a key); both off by default |
 | Games | "fetch quotes" adds new cryptograms from a public quote API; bundled puzzles work offline |
 
@@ -150,15 +150,17 @@ cross-app event ledger (`la_events_v1`) that Life Architecture reads.
 LA-Shared's `README.md` is the contract (including the exact Vite wiring);
 its `ADOPTION.md` is the checklist a new app follows.
 
-New apps copy the patterns of `apps/whist`: same dependency set, dark
-mobile-first UI, a `base` that switches between `/life-architecture/<name>/`
-and `./` on `--mode android`, the `@shared` Vite alias, `sharedSw({ name })`
+New apps copy the patterns of [Lulushu12/Whist](https://github.com/Lulushu12/Whist):
+same dependency set, dark mobile-first UI, a `base` that switches between the
+app's Pages path (`/<Name>/` in its own repo, `/life-architecture/<name>/`
+here) and `./` on `--mode android`, the `@shared` Vite alias, `sharedSw({ name })`
 in the plugin list, `registerSw()` from the app, a config snapshot per record
 with totals derived on read, and single-key localStorage persistence written
 through on every state change via `createStore`.
 
-All five apps share one origin on GitHub Pages (and with Food, Chess and Ortho,
-which live in their own repos at `/Food/`, `/Chess/` and `/Ortho/`), so they share localStorage
+All four apps share one origin on GitHub Pages (and with Food, Chess, Ortho and
+Whist, which live in their own repos at `/Food/`, `/Chess/`, `/Ortho/` and
+`/Whist/`), so they share localStorage
 and CacheStorage. Never clear caches you do not own by name prefix, and never
 assume a storage key is private to one app.
 
