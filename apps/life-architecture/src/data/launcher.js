@@ -8,7 +8,8 @@ export const APPS = [
   { id: "games", name: "Games", key: "games-v1", glyph: "▣" },
   // Chess lives in its own repo at /Chess/; its store key stays "chess-v1".
   { id: "chess", name: "Chess", key: "chess-v1", glyph: "♞", href: "/Chess/" },
-  { id: "whist", name: "Whist", key: "whist-rentz-v1", glyph: "♠" },
+  // Whist lives in its own repo at /Whist/; its store key stays "whist-rentz-v1".
+  { id: "whist", name: "Whist", key: "whist-rentz-v1", glyph: "♠", href: "/Whist/" },
   // Ortho lives in its own repo at /Ortho/; its store key stays "ortho-v1".
   { id: "ortho", name: "Ortho", key: "ortho-v1", glyph: "✚", href: "/Ortho/" },
 ];
