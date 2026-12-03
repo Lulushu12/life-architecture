@@ -69,9 +69,11 @@ Ortho, Whist, Puzzles and Food now have their own repos. They share:
 
 ## Android
 
-Capacitor wraps the same web build. `android.yml` builds the APK on every
-push to `main` and attaches it to the `<app>-latest` Release (a fixed URL).
-The version comes from the workflow run number. Builds are signed with the
+Capacitor wraps the same web build. `android-apks.yml` builds an APK for
+each app on a push to `main` that touches `apps/**` (or on a manual run) and
+attaches it to the `<app>-latest` Release (a fixed URL). Version numbers
+from the workflow run number come with PR #32; until it is merged every
+APK is `versionCode 1` / `"1.0"`. Builds are signed with the
 suite's one release key when the four `ANDROID_KEYSTORE_*` repository
 secrets are set, otherwise with a throwaway debug key (and then an update
 can't install over the previous APK: the user has to back up, uninstall,
